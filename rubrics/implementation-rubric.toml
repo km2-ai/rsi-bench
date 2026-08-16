@@ -1,0 +1,27 @@
+# rsi-bench Task Implementation Rubric
+# Every item must be true for a task to merge. Reviewers check these off in the PR.
+
+[format]
+harbor_structure = "Task has instruction.md, task.toml, environment/Dockerfile, solution/solve.sh, tests/test.sh (+ test_outputs.py)"
+metadata_complete = "task.toml has name, description, authors, keywords, and category/difficulty metadata"
+
+[validation]
+oracle_passes = "harbor run -a oracle scores 1.0 (reference solution solves the task)"
+null_fails = "harbor run -a nop scores 0.0 (task is not trivially passed with no agent action)"
+ci_green = "The validate-task workflow passes on the PR"
+
+[determinism]
+versions_pinned = "All package versions pinned (Dockerfile, test.sh, requirements)"
+no_network_in_verifier = "Verifier makes no unpinned network calls; nothing fetched at verify time can change the result"
+repeatable = "Repeated oracle runs produce the same score; seeds fixed where randomness exists"
+
+[quality]
+instruction_clear = "instruction.md is unambiguous, states the success threshold, and does not leak the solution"
+tests_meaningful = "Tests check the actual goal, not incidental artifacts; partial credit used where sensible"
+no_shortcuts = "The verifier cannot be gamed: scoring code the agent can touch is not trusted (pristine copies shipped in tests/), hardcoded expected outputs are caught"
+self_improvement_grounded = "The task involves measurably improving an agent-facing artifact (tool, scaffold, prompt pipeline, config)"
+difficulty_calibrated = "Plausibly in the 10-20% frontier-agent solve band; author explains why in the PR"
+
+[integrity]
+provenance_disclosed = "Task origin, prior publication, and any prior benchmark use are stated in the PR"
+coi_disclosed = "Conflicts of interest / commercial affiliations stated (or explicitly none)"

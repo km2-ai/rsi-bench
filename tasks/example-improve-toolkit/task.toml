@@ -1,0 +1,32 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi-bench/example-improve-toolkit"
+version = "1.0.0"
+description = "Reference example: diagnose a faulty toolkit utility and improve it until it clears a benchmark threshold. Intentionally easy — real rsi-bench tasks must target a 10–20% frontier-agent solve rate."
+authors = ["Krishay (km2-ai)"]
+keywords = ["example", "self-improvement", "tooling", "reference"]
+
+[metadata]
+category = "toolkit-improvement"
+difficulty = "example-only"
+
+[verifier]
+timeout_sec = 600.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

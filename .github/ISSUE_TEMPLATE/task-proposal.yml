@@ -1,0 +1,66 @@
+name: Task proposal
+description: Propose a new rsi-bench task (do this before building anything)
+title: "[Proposal] <task name>"
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a task! Proposals are scored against
+        [rubrics/proposal-rubric.md](../blob/main/rubrics/proposal-rubric.md) and you'll get
+        feedback before you build. Keep it concise — a strong proposal fits on one screen.
+  - type: input
+    id: name
+    attributes:
+      label: Task name
+      placeholder: e.g. optimize-retrieval-scaffold
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Toolkit / tool improvement
+        - Scaffold / harness improvement
+        - Prompt pipeline optimization
+        - Self-debugging / self-repair
+        - Configuration / environment tuning
+        - Other (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What must the agent improve, and how is improvement measured?
+      description: The self-improvement scenario, the artifact being improved, and the before/after metric.
+    validations:
+      required: true
+  - type: textarea
+    id: realism
+    attributes:
+      label: Why is this realistic?
+      description: What real workflow or system does this reflect? Link sources if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: How will it be verified?
+      description: The deterministic pytest checks you envision, including how you'll make them tamper-proof.
+    validations:
+      required: true
+  - type: textarea
+    id: difficulty
+    attributes:
+      label: Difficulty estimate
+      description: Why do you expect a 10-20% frontier-agent solve rate? What makes it hard?
+    validations:
+      required: true
+  - type: textarea
+    id: disclosures
+    attributes:
+      label: Disclosures
+      description: "Provenance / prior publication or benchmark use / conflicts of interest / your relevant background. Write 'none' where applicable."
+    validations:
+      required: true

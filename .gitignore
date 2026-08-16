@@ -1,0 +1,16 @@
+# Harbor job outputs
+jobs/
+jobs-*/
+dist.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Secrets
+.env

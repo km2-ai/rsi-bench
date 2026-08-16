@@ -1,0 +1,22 @@
+[
+  {"text": "there are 3 cats and 12 dogs", "expected": ["3", "12"]},
+  {"text": "no numbers here", "expected": []},
+  {"text": "score 100", "expected": ["100"]},
+  {"text": "port 8080 open", "expected": ["8080"]},
+  {"text": "1 2 3", "expected": ["1", "2", "3"]},
+  {"text": "year 2026", "expected": ["2026"]},
+  {"text": "temperature -5 degrees", "expected": ["-5"]},
+  {"text": "delta was -12 today", "expected": ["-12"]},
+  {"text": "pi is roughly 3.14", "expected": ["3.14"]},
+  {"text": "rate 0.25 per hour", "expected": ["0.25"]},
+  {"text": "loss -0.5 then gain 2.75", "expected": ["-0.5", "2.75"]},
+  {"text": "coords -3.5, 42", "expected": ["-3.5", "42"]},
+  {"text": "balance: -100.00 USD", "expected": ["-100.00"]},
+  {"text": "0.1 + 0.2", "expected": ["0.1", "0.2"]},
+  {"text": "v2.5 released", "expected": ["2.5"]},
+  {"text": "-7", "expected": ["-7"]},
+  {"text": "from -1.5 to 1.5", "expected": ["-1.5", "1.5"]},
+  {"text": "chapter 7, page 12", "expected": ["7", "12"]},
+  {"text": "growth 12.5 percent, dip -3 points", "expected": ["12.5", "-3"]},
+  {"text": "IDs 4, 8, 15, 16, 23, 42", "expected": ["4", "8", "15", "16", "23", "42"]}
+]
